@@ -1,11 +1,34 @@
-<div align="center">
+# 地形大師 - 等高線與試題生成器
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+這是一個專為地理教育設計的 Web 應用程式，能夠隨機生成等高線地形圖，並利用 Gemini AI 產生相關的地理試題。
 
-  <h1>Built with AI Studio</h2>
+## 功能特點
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **隨機地形生成**：自動產生具有不同海拔與地勢特徵的等高線圖。
+- **等高線繪製**：精確繪製首曲線與計曲線，並標示海拔高度。
+- **AI 試題生成**：根據目前地圖特徵，由 Gemini AI 編寫專業的地理練習題。
+- **即時回饋**：提供作答檢查與詳細的題目解析。
+- **圖片下載**：可將生成的等高線圖下載為 PNG 格式。
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 使用說明
 
-</div>
+1. **設定 API Key**：
+   - 本程式使用 Google Gemini AI 進行試題生成。
+   - **請於網頁介面點擊右上角的「設定」按鈕，輸入您的 Gemini API Key。**
+   - 金鑰將安全地儲存在您的瀏覽器本地 (localStorage)，不會上傳至任何伺服器。
+
+2. **生成地圖**：
+   - 點擊「隨機生成」按鈕可更換不同的地形。
+
+3. **練習試題**：
+   - 設定好 API Key 後，點擊「生成 AI 試題」。
+   - 選擇答案後，系統會自動顯示正確與否以及詳細解析。
+
+## 技術架構
+
+- **前端框架**：React 19
+- **樣式工具**：Tailwind CSS
+- **動畫效果**：Motion (motion/react)
+- **圖標庫**：Lucide React
+- **AI 模型**：Google Gemini 3 Flash
+- **部署平台**：Cloudflare Pages
